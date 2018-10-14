@@ -1,0 +1,1 @@
+https://mybinder.org/v2/gh/dimyme/ipnb.git/master
